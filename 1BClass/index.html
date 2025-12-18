@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Login Interaktif & Responsif</title>
+    
+    <link rel="stylesheet" href="hias.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body class="body">
+
+    <div class="login-container" id="loginContainer">
+        
+        <h2>
+            <img src="enter.png" alt="Kunci" class="login-icon"> 
+            Asup
+        </h2>
+
+        <div class="form-content">
+            <form id="loginForm">
+                
+                <div class="input-group">
+                    <label for="username">Aran Maneh:</label>
+                    <input style="outline-color: black;outline-style: auto;outline-offset: 4px;" id="username" name="username" required aria-label="Masukkan Username">
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Kata Sandina:</label>
+                    <input style="outline-color: black;outline-style: auto;outline-offset: 4px;" type="password" id="password" name="password" required aria-label="Masukkan Password">
+                </div>
+                
+                <button style="outline-style: solid;outline-color: black;" type="submit">Asup</button>
+                <p class="error-message" id="errorMessage"></p>
+            </form>
+        </div>
+    </div>
+    
+
+    </body>
+</html>
